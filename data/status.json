@@ -1,6 +1,6 @@
 {
   "status": "REVIEW",
-  "warning": "新版待審查詢；含115/12/1等未來日期；非現行適用版本。全部REVIEW，不作為健保給付判斷。",
+  "warning": "給付規定115.11.23版｜資料待人工核對（REVIEW）｜適用範圍及施行日期請依各項官方公告確認。",
   "index_scope": "OFFICIAL_20261123_PUBLIC_REVIEW_PREVIEW",
   "nodes": 10075,
   "tables": 224,
@@ -18,7 +18,7 @@
       "announcement_date": null,
       "page_updated_date": "2026-11-27",
       "effective_date": null,
-      "date_status": "新版待審預覽；含未來日期，不能視為現行適用",
+      "date_status": "適用範圍及施行日期待依各項官方公告核對（REVIEW）",
       "verification_status": "REVIEW",
       "pdf_url": "/documents/pay.pdf",
       "pdf_sha256": "91eb95c3472d2540c5ab0542e3816eb2bc65912f9cd036349fb9ebf1fe1e719c",
